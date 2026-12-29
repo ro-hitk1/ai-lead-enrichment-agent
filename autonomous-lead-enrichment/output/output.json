@@ -1,0 +1,795 @@
+{
+  "generated_at_utc": "2026-12-29T19:48:13.144117+00:00",
+  "companies": [
+    {
+      "enrichment": {
+        "company_name": "Postman",
+        "website": "https://postman.com",
+        "company_overview": "Postman is an API platform that simplifies each step of the API lifecycle and streamlines collaboration to create better APIs faster.",
+        "industry": "Software / API Development",
+        "products_and_services": [
+          "API platform for building and using APIs",
+          "API lifecycle management",
+          "Collaboration tools for API teams",
+          "API testing",
+          "API mocking",
+          "API monitoring",
+          "CI integration",
+          "Performance testing"
+        ],
+        "target_customers": "Developers, engineering teams, and organizations building, testing, and managing APIs",
+        "ideal_customer_profile": "Organizations and development teams that require comprehensive API lifecycle management and collaboration tools.",
+        "public_emails": [],
+        "leadership": [
+          {
+            "name": "Ankit Sobti",
+            "role": "Founder",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane."
+              },
+              {
+                "source_url": "https://www.postman.com/about-postman",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane."
+              }
+            ],
+            "confidence_score": 0.92
+          },
+          {
+            "name": "Abhinav Asthana",
+            "role": "CEO and co-founder",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process."
+              },
+              {
+                "source_url": "https://www.postman.com/about-postman",
+                "supporting_text": "Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process."
+              }
+            ],
+            "confidence_score": 0.95
+          },
+          {
+            "name": "Abhijit Kane",
+            "role": "Founder",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane."
+              },
+              {
+                "source_url": "https://www.postman.com/about-postman",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane."
+              }
+            ],
+            "confidence_score": 0.92
+          }
+        ],
+        "sources": [
+          {
+            "source_url": "https://www.postman.com/company/about-postman",
+            "supporting_text": "Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster."
+          }
+        ],
+        "confidence_score": 0.9,
+        "status": "completed",
+        "errors": []
+      },
+      "external_search": {
+        "company_name": "Postman",
+        "website": "https://postman.com",
+        "candidates": [
+          {
+            "name": "Ankit Sobti",
+            "role": "Founder",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "title": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "!\\Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.818011
+              },
+              {
+                "source_url": "https://www.postman.com/about-postman",
+                "title": "About Postman",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.7947038
+              },
+              {
+                "source_url": "https://marketing.postman.com/company/about-postman",
+                "title": "About Postman",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.77713084
+              },
+              {
+                "source_url": "https://www.clay.com/dossier/postman-executives",
+                "title": "List of Postman Executives & Org Chart | Clay",
+                "supporting_text": "Directly under him are the Co-Founders Ankit Sobti, the CTO, and Abhijit Kane, who focus on technical strategy and product development, respectively, ensuring that innovation and customer-centric solutions are at the core of Postman's offerings.",
+                "source_type": "external_search",
+                "result_type": "leadership",
+                "score": 0.8221891
+              },
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "title": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "!\\Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.8152325
+              }
+            ]
+          },
+          {
+            "name": "Abhinav Asthana",
+            "role": "CEO and co-founder",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "title": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "!\\Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.818011
+              },
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "title": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "[...] ## The founders Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.818011
+              },
+              {
+                "source_url": "https://www.postman.com/about-postman",
+                "title": "About Postman",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.7947038
+              },
+              {
+                "source_url": "https://www.postman.com/about-postman",
+                "title": "About Postman",
+                "supporting_text": "Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.7947038
+              },
+              {
+                "source_url": "https://marketing.postman.com/company/about-postman",
+                "title": "About Postman",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.77713084
+              },
+              {
+                "source_url": "https://marketing.postman.com/company/about-postman",
+                "title": "About Postman",
+                "supporting_text": "Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.77713084
+              },
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "title": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "!\\Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.8152325
+              },
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "title": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "[...] ## The founders Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.8152325
+              },
+              {
+                "source_url": "https://www.postman.com/about-postman",
+                "title": "About Postman",
+                "supporting_text": "Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.8067004
+              }
+            ]
+          },
+          {
+            "name": "Abhijit Kane",
+            "role": "Founder",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "title": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "!\\Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.818011
+              },
+              {
+                "source_url": "https://www.postman.com/about-postman",
+                "title": "About Postman",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.7947038
+              },
+              {
+                "source_url": "https://marketing.postman.com/company/about-postman",
+                "title": "About Postman",
+                "supporting_text": "Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.77713084
+              },
+              {
+                "source_url": "https://www.clay.com/dossier/postman-executives",
+                "title": "List of Postman Executives & Org Chart | Clay",
+                "supporting_text": "Directly under him are the Co-Founders Ankit Sobti, the CTO, and Abhijit Kane, who focus on technical strategy and product development, respectively, ensuring that innovation and customer-centric solutions are at the core of Postman's offerings.",
+                "source_type": "external_search",
+                "result_type": "leadership",
+                "score": 0.8221891
+              },
+              {
+                "source_url": "https://www.postman.com/company/about-postman.md",
+                "title": "https://www.postman.com/company/about-postman.md",
+                "supporting_text": "!\\Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane.",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.8152325
+              }
+            ]
+          }
+        ],
+        "leadership_sources": [
+          {
+            "source_url": "https://www.postman.com/company/about-postman.md",
+            "title": "https://www.postman.com/company/about-postman.md",
+            "supporting_text": "--- title: \"About Postman\" description: \"Meet Postman's founders and learn about our platform, our customers, our investors, our locations, and more.\" url: \" --- # About Postman Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.    !\\Our Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane. Photograph. [...] ## The founders Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process. As the tool's usage quickly exploded, Abhinav recruited two of his former colleagues, Ankit Sobti and Abhijit Kane, to help him create Postman, Inc. Postman is now the world's leading API platform, and the three founders still lead the company to this day.",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.818011
+          },
+          {
+            "source_url": "https://www.postman.com/jp/company/about-postman",
+            "title": "Postmanについて",
+            "supporting_text": "# Postmanについて\n## 創業者たち\nPostmanは、特定の課題を解決するためのサイドプロジェクトとして始まりました。Postmanの共同創業者でありCEOであるAbhinav Asthana（アビナフ・アシュタナ）は、APIテストのプロセスを簡素化するツールの開発に着手しました。このツールは瞬く間に広まり、Abhinavは元同僚のAnkit Sobti（アンキット・ソブティ）とAbhijit Kane（アビジット・カーネ）を招いて、Postman, Inc.の設立に協力してもらいました。現在、Postmanは世界をリードするAPIプラットフォームとなっており、3人の創業者は今なお会社を率いています。\n\n（写真は左から順に、Ankit Sobti、Abhinav Asthana、Abhijit Kane）",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.81331253
+          },
+          {
+            "source_url": "https://www.postman.com/about-postman",
+            "title": "About Postman",
+            "supporting_text": "# About Postman\nPostman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.\n\nOur Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane. Photograph. [...] \n\n## The founders\nPostman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process. As the tool's usage quickly exploded, Abhinav recruited two of his former colleagues, Ankit Sobti and Abhijit Kane, to help him create Postman, Inc. Postman is now the world's leading API platform, and the three founders still lead the company to this day. [...] (Photo caption from left to right, Ankit Sobti, Abhinav Asthana, and Abhijit Kane).\n\n## Our values\n\nAt Postman, we create with the same curiosity that we see in our users. We value transparency and honest communication. We love to hear about our successes, but we value and appreciate the opportunity to learn and grow from each other's mistakes.",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.7947038
+          },
+          {
+            "source_url": "https://marketing.postman.com/company/about-postman",
+            "title": "About Postman",
+            "supporting_text": "\\\nOrbit  \n\\\nTurn any task into the right API calls\n\n  \n\\\nPassport  \n\\\nSecure API access for agents and humans\n\n# About Postman\n\nPostman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.\n*  \nOur Founders Ankit Sobti, Abhinav Asthana, and Abhijit Kane. Photograph. [...] \n\n## The founders\nPostman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process. As the tool's usage quickly exploded, Abhinav recruited two of his former colleagues, Ankit Sobti and Abhijit Kane, to help him create Postman, Inc. Postman is now the world's leading API platform, and the three founders still lead the company to this day.\n\n(Photo caption from left to righ",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.77713084
+          },
+          {
+            "source_url": "https://www.postman.com/postman-best-practices/api-test-automation",
+            "title": "API Test Automation Best Practices with Postman",
+            "supporting_text": "# API Test Automation\nAbhinav Asthana\n\nAbhinav Asthana\n\nPostman CEO and Co-founder\n\nAnkit Sobti\n\nAnkit Sobti\n\nPostman Field CTO and Co-founder\n\nAs developers shift from writing code to higher-level tasks like system design and building more complex architectures, testing becomes even more critical. API testing is a continuous process that occurs alongside any modifications to the API's behavior, such as changes in the codebase, components, infrastructure, or dependencies.",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.7159208
+          },
+          {
+            "source_url": "https://www.clay.com/dossier/postman-executives",
+            "title": "List of Postman Executives & Org Chart | Clay",
+            "supporting_text": "# 1) Abhinav Asthana\nAbhinav Asthana, the Co-Founder and CEO at Postman, plays a pivotal role in steering the company's strategic vision and operational execution. His leadership ensures that Postman remains at the forefront of innovation in the API development space.\n\nUnder Abhinav's guidance, Postman has grown exponentially, becoming an essential tool for developers worldwide. He has been instrumental in fostering a culture of continuous improvement and customer-centric development. [...] \n# 2) Ankit Sobti\nAnkit Sobti, the Co-Founder and CTO at Postman, is responsible for overseeing the technical strategy and ensuring the seamless integration of innovative solutions within the platform. His expertise in software engineering and leadership plays a crucial role in driving Postman's technological advancements. [...] \n# Postman Org Chart\nAt the top of Postman's organizational chart is Abhinav Asthana, the Co-Founder and CEO, who oversees the company's strategic vision and operational execution. Directly under him are the Co-Founders Ankit Sobti, the CTO, and Abhijit Kane, who focus on technical strategy and product development, respectively, ensuring that innovation and customer-centric solutions are at the core of Postman's offerings.",
+            "source_type": "external_search",
+            "result_type": "leadership",
+            "score": 0.8221891
+          },
+          {
+            "source_url": "https://www.zippia.com/postman-careers-139479/executives",
+            "title": "Postman CEO And Leadership: Executives and Demographics - Zippia",
+            "supporting_text": "# Postman CEO and leadership\n## Postman CEO and executives\nAbhijit Kane\n\nCo-Founder\n\nAnkit Sobti\n\nFounder and CTO\n\nAnand Babu Periasamy\n\nBoard Member\n\nDevdutt Yellurkar\n\nBoard Member\n\nSameer Brij Verma\n\nFounding Investor Led Seed and Series A Investment\n\nAbinash Tripathy\n\nBoard Member\n\nRam Gupta\n\nBoard Member\n\nDo you work at Postman?\n\nDoes the leadership team provide a clear direction for Postman?\n\n## Postman jobs\n\n## Postman founders\n\nName & TitleBio\n\nAbhinav Asthana\n\nFounder and CEO\n\nAbhijit Kane\n\nCo-Founder\n\nAnkit Sobti\n\nFounder and CTO",
+            "source_type": "external_search",
+            "result_type": "leadership",
+            "score": 0.8054792
+          }
+        ],
+        "linkedin_sources": [],
+        "errors": [],
+        "api_request_attempts": 3
+      }
+    },
+    {
+      "enrichment": {
+        "company_name": "Supabase",
+        "website": "https://supabase.com",
+        "company_overview": "Supabase is an open‑source backend platform that provides a Postgres database, real‑time APIs, and a suite of developer tools.",
+        "industry": "Software / Cloud Services",
+        "products_and_services": [
+          "Free, Pro, Team and Enterprise subscription plans",
+          "Stripe Subscriptions Starter kit",
+          "Next.js Starter template",
+          "AI Chatbot template",
+          "LangChain + Next.js Starter",
+          "AWS Marketplace subscription management"
+        ],
+        "target_customers": "Software developers, SaaS founders, and small to medium enterprises",
+        "ideal_customer_profile": "Developers and startup founders building web or mobile applications who need a scalable backend without managing infrastructure.",
+        "public_emails": [
+          "tax-documents@supabase.io"
+        ],
+        "leadership": [
+          {
+            "name": "Ant Wilson",
+            "role": "Co-founder and CTO",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://mantisai.in/companies/supabase",
+                "supporting_text": "Supabase was founded in 2020 by Paul Copplestone (Co-founder and CEO), Ant Wilson (Co-founder and CTO)."
+              }
+            ],
+            "confidence_score": 1.0
+          },
+          {
+            "name": "Paul Copplestone",
+            "role": "Co-founder and CEO",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://mantisai.in/companies/supabase",
+                "supporting_text": "Paul Copplestone, Co-founder and CEO; Ant Wilson, Co-founder and CTO."
+              }
+            ],
+            "confidence_score": 1.0
+          }
+        ],
+        "sources": [
+          {
+            "source_url": "https://supabase.com/contribute/about",
+            "supporting_text": "We’re building a community of helpers and contributors who help developers succeed."
+          },
+          {
+            "source_url": "https://supabase.com/docs/guides/platform/billing-on-supabase",
+            "supporting_text": "Supabase offers different subscription plans—Free, Pro, Team, and Enterprise."
+          },
+          {
+            "source_url": "https://supabase.com/",
+            "supporting_text": "An open-source AI chatbot app template built with Next.js, the Vercel AI SDK, OpenAI, and Supabase."
+          },
+          {
+            "source_url": "https://supabase.com/docs/guides/platform/aws-marketplace/manage-your-subscription",
+            "supporting_text": "If you want your subscription to be downgraded to the Free Plan at the end of the current billing cycle, you need to disable auto-r"
+          },
+          {
+            "source_url": "https://supabase.com/docs/guides/platform/billing-faq",
+            "supporting_text": "ization is tax-exempt, submit your exemption certificate to tax-documents@supabase.io so we can verify and apply the exemption to your organizati"
+          }
+        ],
+        "confidence_score": 0.92,
+        "status": "completed",
+        "errors": []
+      },
+      "external_search": {
+        "company_name": "Supabase",
+        "website": "https://supabase.com",
+        "candidates": [
+          {
+            "name": "Ant Wilson",
+            "role": "Co-founder and CTO",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://mantisai.in/companies/supabase",
+                "title": "Supabase: Founders, Leadership & Company Facts (Dec 2026)",
+                "supporting_text": "Supabase was founded in 2020 by Paul Copplestone (Co-founder and CEO), Ant Wilson (Co-founder and CTO).",
+                "source_type": "external_search",
+                "result_type": "leadership",
+                "score": 0.82741016
+              }
+            ]
+          },
+          {
+            "name": "Paul Copplestone",
+            "role": "Co-founder and CEO",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://mantisai.in/companies/supabase",
+                "title": "Supabase: Founders, Leadership & Company Facts (Dec 2026)",
+                "supporting_text": "Paul Copplestone, Co-founder and CEO; Ant Wilson, Co-founder and CTO.",
+                "source_type": "external_search",
+                "result_type": "leadership",
+                "score": 0.82741016
+              }
+            ]
+          }
+        ],
+        "leadership_sources": [
+          {
+            "source_url": "https://supabase.com/solutions/ai-builders?ref=productled.gallery",
+            "title": "Supabase for AI Builders",
+            "supporting_text": "# Supabase for AI Builders\nKevin Michael\n  \n  Kevin MichaelTempo - CEO\n\nWe chose Supabase because it's extremely user friendly and covers all the needs to build full-stack applications.\n\nAnton Osika\n\nAnton OsikaLovable - CEO\n\nSupabase is awesome. Supabase is the key database integration that we have...because it’s the best product in the world for storing and retrieving data.\n\nEric Simmons\n\nEric SimmonsBolt.new - CEO [...] v0 integrates with Supabase seamlessly. If you ask v0 to generate an application and it needs Supabase, you’ll be prompted to create a Supabase account right there in the application.\n\nGuillermo Rauch\n\nGuillermo RauchVercel (v0) - CEO\n\nSupabase is the missing piece for building full-stack React apps and has been our go-to for a long time. We love Supabase and so do our customers.\n\nKevin Michael\n\nKevin MichaelTempo - CEO",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.73848045
+          },
+          {
+            "source_url": "https://supabase.com/customers/soshi.md",
+            "title": "https://supabase.com/customers/soshi.md",
+            "supporting_text": "&gt; &gt; \\— Elijah Muraoka, Co-Founder & CEO, Soshi ## Why Supabase was the right platform &gt; Supabase didn't just help us move fast. It helped us build with confidence. &gt; &gt; \\— Michael Long, Co-Founder & CTO, Soshi The Soshi team never had to worry about stitching together multiple services or battling vendor lock-in. [...] &gt; &gt; \\— Elijah Muraoka, Co-Founder & CEO, Soshi Both Elijah and Michael recommend hackathons not just for the prizes—but for the focus, creativity, and feedback they unlock. And they believe Supabase is the best platform to bring new ideas to life. They're now hiring and continuing to scale. If you love building with Supabase, they'd love to hear from you. [...] \n\n## Looking Ahead The next chapter for Soshi is ambitious: - Turning their V1 into a true AI-powered marketing employee - Expanding beyond X to platforms like LinkedIn, Threads, and Medium - Growing their team and feature set while staying nimble and user-focused &gt; Supabase gave us the foundation to build in a weekend—and now it's helping us scale to millions. &gt; &gt; \\— Elijah Muraoka, Co-Founder & CEO, Soshi ## Follow in Soshi's footsteps \\Find a Supabase hackathon near you.",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.6820445
+          },
+          {
+            "source_url": "https://supabase.com/customers/soshi",
+            "title": "Soshi | Supabase Customer Stories",
+            "supporting_text": "# From Hackathon to Funded Startup: How Soshi Built an AI Social Media Manager on Supabase\n## From idea to impact\n> We went from a weekend hackathon project to a funded startup with real users and revenue all during what was supposed to be my last semester in college.\n> \n> Elijah Muraoka, Co-Founder & CEO, Soshi avatar\n> \n> Elijah Muraoka, Co-Founder & CEO, Soshi\n\n## Why Supabase was the right platform\n\n> Supabase didn't just help us move fast. It helped us build with confidence.\n> \n> Michael Long, Co-Founder & CTO, Soshi avatar\n> \n> Michael Long, Co-Founder & CTO, Soshi [...] \n## Advice for other founders\n> If you're thinking about doing a Supabase hackathon, just do it. You never know what it might become.\n> \n> Elijah Muraoka, Co-Founder & CEO, Soshi avatar\n> \n> Elijah Muraoka, Co-Founder & CEO, Soshi\n\nBoth Elijah and Michael recommend hackathons not just for the prizes—but for the focus, creativity, and feedback they unlock. And they believe Supabase is the best platform to bring new ideas to life. [...] \n## Looking Ahead\n> Supabase gave us the foundation to build in a weekend—and now it's helping us scale to millions.\n> \n> Elijah Muraoka, Co-Founder & CEO, Soshi avatar\n> \n> Elijah Muraoka, Co-Founder & CEO, Soshi\n\n## Follow in Soshi's footsteps\n\nFind a Supabase hackathon near you. Be sure to read Soshi's complete guide to preparing for a hackathon.",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.6744794
+          },
+          {
+            "source_url": "https://supabase.com/customers/dreambase",
+            "title": "Dreambase | Supabase Customer Stories",
+            "supporting_text": "# How Dreambase shipped a mobile app in a weekend on Supabase and Expo\nDreambase monitors Supabase projects for security, cost and performance issues, and tells you, or your agents, what to fix. Built on Supabase by co-founders Andy Keil (CEO) and Kyle Ledbetter (CTO).\n\n## AI tools\n\nReady to get started?\n\n## Key results\n\nDreambase watches over Supabase projects, and it's built on Supabase itself. [...] \n## A three-week challenge, finished over a weekend\n> It was Supabase's build in a weekend, scale to millions. Kyle jumped in, and over the weekend he came back and said that, thanks to Expo, we did it.\n> \n> Andy Keil, co-founder and CEO, Dreambase avatar\n> \n> Andy Keil, co-founder and CEO, Dreambase\n\nThe resulting app looked better than the web app, so the team rebuilt the web app to match it. Mobile-first forced them to strip the product down to what a user needs to see, and the widgets were the part Andy didn't expect.",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.66974485
+          },
+          {
+            "source_url": "https://supabase.com/events/supabase-ai-hackathon-at-y-combinator.md",
+            "title": "https://supabase.com/events/supabase-ai-hackathon-at-y-combinator.md",
+            "supporting_text": "YC has generously offered to host the event and will be there to judge projects alongside Supabase founders Copple and Ant. \\Anthropic is also supporting the hackathon and will provide credits to every team. \\\\This event is full and invite only.\\ ### Jury - YC partners - Ant Wilson - CTO and Co-Founder at Supabse - Paul Copplestone - CEO and Co-Founder at Supabase ### Prizes - Supabase credits and swag - Brunch with Supabase founders We encourage everyone to apply and hope to see you there!",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.6673645
+          },
+          {
+            "source_url": "https://komo.ai/directory/supabase",
+            "title": "What is Supabase? Profile, leadership & funding — Komo",
+            "supporting_text": "# What is Supabase?\n## Who leads Supabase?\nSupabase is led by Paul Copplestone, with technical, product, and go-to-market ownership spread across the leadership team.\n* PC\nPaul CopplestoneCo-founder & CEOCo-founder since 2020Leads company strategy, community, and fundraising.\n* AW\nAnt WilsonCo-founder & CTOCo-founder since 2020Leads technical direction around Postgres and developer platform architecture.\n* SC [...] \n## How do you contact Supabase's leadership?\nEmail format`first@supabase.com (format-following example, not a verified personal mailbox)`\n* Paul CopplestoneCo-founder & CEOpaul@supabase.com\n* Ant WilsonCo-founder & CTOant@supabase.com\n* Sales teamEnterprise salessales@supabase.com\nSources:Supabase websiteSupabase contact or pricing page\n\n## How much funding has Supabase raised?\n\nSupabase has $521M disclosed equity; its latest disclosed valuation/status is $5.1B last disclosed valuation. [...] \n## How did Supabase get here?\n1. Jan 2020Company foundedPaul Copplestone and Ant Wilson start Supabase.\n2. 2020YC and launch momentumPositioning as the open-source Firebase alternative drives early adoption.\n3. May 2022Series B raisedSupabase raises $80M as hosted Postgres adoption grows.\n4. Apr 2024OrioleDB acquiredSupabase acquires OrioleDB to invest deeper in Postgres storage.\n5. Apr 2025Series D raisedSupabase reaches a $2B valuation.\n6. Oct 2025Series E raisedSupabase raises at a $5.1B valuation.",
+            "source_type": "external_search",
+            "result_type": "leadership",
+            "score": 0.8318272
+          },
+          {
+            "source_url": "https://mantisai.in/companies/supabase",
+            "title": "Supabase: Founders, Leadership & Company Facts (Dec 2026)",
+            "supporting_text": "# Supabase: founders, leadership and company facts\nSupabase is a private company (developer tools / database (Postgres)) headquartered in San Francisco, CA, United States, founded in 2020. It was founded by Paul Copplestone, Ant Wilson.\n\n## About Supabase\n\nSupabase is an open-source Postgres development platform offering database, auth, storage, edge functions and vector search; it became a default backend for AI \"vibe-coding\" tools. It raised at a $10B+ valuation in June 2026. [...] \n\n## Key facts\n| Fact | Value |\n|---|---|\n| Headquarters | San Francisco, CA, United States |\n| Founded | 2020 |\n| Sector | developer tools / database (Postgres) |\n| Ownership | Venture-backed startup |\n| Last round | $500M at a $10.5B valuation (2026-06) |\n| Website | supabase.com | [...] \n## Common questions\n### Who founded Supabase?\nSupabase was founded in 2020 by Paul Copplestone (Co-founder and CEO), Ant Wilson (Co-founder and CTO).\n\n### Who leads Supabase?\n\nPaul Copplestone, Co-founder and CEO; Ant Wilson, Co-founder and CTO. Checked 24 December 2026; the pages used are listed under Sources.\n\n### Where is Supabase headquartered?\n\nSupabase is headquartered in San Francisco, CA, United States.",
+            "source_type": "external_search",
+            "result_type": "leadership",
+            "score": 0.82741016
+          },
+          {
+            "source_url": "https://getleadwave.io/dossier/supabase",
+            "title": "Supabase in 2026: Revenue, Valuation, Funding, CEO - LeadWave",
+            "supporting_text": "# Supabase at a glance\n| Question | Answer | As of |\n|---|---|---|\n| Developers | More than 13 million | Oct 2, 2026 |\n| Employees | 350+ in 60+ countries | Nov 2026 |\n| CEO | Paul Copplestone, co-founder | Nov 2026 |\n| CTO | Ant Wilson, co-founder | Nov 2026 |\n| Founded | 2020; Y Combinator Summer 2020 | 2020 |\n| Headquarters | No offices: fully remote, with a business address in Singapore | Nov 2026 |\n| Legal entity | Supabase, Inc., a Delaware corporation | Sep 2026 |\n| Website | supabase.com | 2026 | [...] \n# Who owns Supabase?\nSupabase is private and independent: no larger company owns it. Its owners are co-founders Paul Copplestone and Ant Wilson, its employees and its investors, and it doesn’t publish their stakes. Its lead investors are GIC, which led the Series F and the $150 million that followed; Accel, which led the Series D and co-led the Series E; Peak XV; Coatue, which led the seed and Series A; and Felicis, which led the Series B.",
+            "source_type": "external_search",
+            "result_type": "leadership",
+            "score": 0.81946033
+          },
+          {
+            "source_url": "https://corpdigest.com/compare/mongodb-vs-supabase/leadership-and-history",
+            "title": "MongoDB vs Supabase: CEOs, Founders & Company History",
+            "supporting_text": "# MongoDB vs Supabase: Founders, CEOs and History\nMongoDB was founded in 2007 by Dwight Merriman, Eliot Horowitz, Kevin Ryan and is led by CJ Desai. Supabase was founded in 2020 by Paul Copplestone, Ant Wilson and is led by Paul Copplestone.\n## Company facts\n\n## Founders\n\n### MongoDB\n- Dwight Merriman\nDwight Merriman co-founded 10gen (now MongoDB) in 2007 after scaling problems with relational databases at DoubleClick shaped his view of how application data should be stored.\n- Eliot Horowitz [...] \n## CEOs and their tenures\n### Supabase\n1. Paul Copplestone2020–present\nCo-founder & CEO\n   \n   Third-time founder from New Zealand who has led Supabase as CEO since 2020.\n   \n   Source\n2. Ant Wilson2020–present\nCo-Founder & CTO\n   \n   As Co-Founder and CTO, he ensures the platform remains completely open-source, heavily driving the aggressive rollout of new features like edge functions and vector storage for AI.\n   \n   Source\n\nSupabase CEO history in full\n## Timeline: MongoDB and Supabase side by side\n01. 2007MongoDB [...] \n## Acquisitions\n### Supabase\nAll Supabase acquisitions\n\n## Questions about MongoDB vs Supabase\n\n### Who is the CEO of MongoDB, Inc. and Supabase?\n\nMongoDB, Inc. is led by CJ Desai and Supabase is led by Paul Copplestone. Both serve as the top executive responsible for the company's strategy, operations, and financial performance.",
+            "source_type": "external_search",
+            "result_type": "leadership",
+            "score": 0.8103289
+          }
+        ],
+        "linkedin_sources": [],
+        "errors": [],
+        "api_request_attempts": 3
+      }
+    },
+    {
+      "enrichment": {
+        "company_name": "Vapi",
+        "website": "https://vapi.ai",
+        "company_overview": "Vapi provides a unified platform for building advanced voice AI agents at enterprise scale.",
+        "industry": "Voice AI / Conversational AI",
+        "products_and_services": [
+          "Unified voice AI platform",
+          "Orchestration and real-time monitoring",
+          "Enterprise-grade configurability",
+          "AI guardrails for model safety",
+          "Compliance with SOC 2, HIPAA, PCI",
+          "Scalable infrastructure for millions of calls"
+        ],
+        "target_customers": "Enterprises, Fortune 100 companies, and teams building or scaling voice AI agents",
+        "ideal_customer_profile": "Companies that require scalable, compliant voice AI solutions for customer support and enterprise operations.",
+        "public_emails": [],
+        "leadership": [
+          {
+            "name": "Jordan Dearsley",
+            "role": "Founder & CEO",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://vapi.ai/vapicon/speakers",
+                "supporting_text": "Jordan Dearsley, Founder & CEO @ Vapi [...]"
+              },
+              {
+                "source_url": "https://vapi.ai/vapicon-2026?coupon=SUPERHUMAN50&shad=1",
+                "supporting_text": "Jordan Dearsley, Founder & CEO @ Vapi [...]"
+              }
+            ],
+            "confidence_score": 0.95
+          },
+          {
+            "name": "Nikhil Gupta",
+            "role": "Founder & CTO",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://vapi.ai/vapicon/speakers",
+                "supporting_text": "Nikhil Gupta, Founder & CTO @ Vapi"
+              },
+              {
+                "source_url": "https://vapi.ai/vapicon-2026?coupon=SUPERHUMAN50&shad=1",
+                "supporting_text": "Nikhil Gupta, Founder & CTO @ Vapi"
+              },
+              {
+                "source_url": "https://vapi.ai/vapicon-2026",
+                "supporting_text": "Nikhil Gupta, Founder & CTO @ Vapi"
+              }
+            ],
+            "confidence_score": 0.95
+          }
+        ],
+        "sources": [
+          {
+            "source_url": "https://vapi.ai/",
+            "supporting_text": "Orchestration, real-time monitoring, and enterprise-grade configurability built for scale."
+          }
+        ],
+        "confidence_score": 0.9,
+        "status": "completed",
+        "errors": []
+      },
+      "external_search": {
+        "company_name": "Vapi",
+        "website": "https://vapi.ai",
+        "candidates": [
+          {
+            "name": "Jordan Dearsley",
+            "role": "Founder & CEO",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://vapi.ai/vapicon/speakers",
+                "title": "VapiCon 2026",
+                "supporting_text": "Jordan Dearsley, Founder & CEO @ Vapi [...]",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.81405276
+              },
+              {
+                "source_url": "https://vapi.ai/vapicon-2026?coupon=SUPERHUMAN50&shad=1",
+                "title": "VapiCon 2026",
+                "supporting_text": "Jordan Dearsley, Founder & CEO @ Vapi [...]",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.8221891
+              }
+            ]
+          },
+          {
+            "name": "Nikhil Gupta",
+            "role": "Founder & CTO",
+            "linkedin_url": null,
+            "evidence": [
+              {
+                "source_url": "https://vapi.ai/vapicon/speakers",
+                "title": "VapiCon 2026",
+                "supporting_text": "Nikhil Gupta, Founder & CTO @ Vapi",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.81405276
+              },
+              {
+                "source_url": "https://vapi.ai/vapicon-2026?coupon=SUPERHUMAN50&shad=1",
+                "title": "VapiCon 2026",
+                "supporting_text": "Nikhil Gupta, Founder & CTO @ Vapi",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.8221891
+              },
+              {
+                "source_url": "https://vapi.ai/vapicon-2026",
+                "title": "VapiCon 2026",
+                "supporting_text": "Nikhil Gupta, Founder & CTO @ Vapi",
+                "source_type": "company_website",
+                "result_type": "leadership",
+                "score": 0.81844676
+              }
+            ]
+          }
+        ],
+        "leadership_sources": [
+          {
+            "source_url": "https://vapi.ai/vapicon/speakers",
+            "title": "VapiCon 2026",
+            "supporting_text": "- Jordan Dearsley, Founder & CEO @ Vapi [...] \n\n## Jordan Dearsley\n  \n  Founder & CEO @ Vapi\n- Nikhil Gupta, Founder & CTO @ Vapi\n## Nikhil Gupta\n  \n  Founder & CTO @ Vapi\n- Harrison Chase, Co-Founder & CEO @ Langchain\n## Harrison Chase\n  \n  Co-Founder & CEO @ Langchain\n- Guillermo Rauch, CEO @Vercel\n## Guillermo Rauch\n  \n  CEO @Vercel\n- Scott Stephenson, Co-Founder & CEO @ Deepgram\n## Scott Stephenson\n  \n  Co-Founder & CEO @ Deepgram\n- Tanay Kothari, Founder & CEO @ Wispr Flow\n## Tanay Kothari\n  \n  Founder & CEO @ Wispr Flow [...] \n## Brooke Hopkins\n  \n  Founder & CEO @ Coval\n- Davit Baghdasaryan, Co-Founder & CEO @ Krisp\n## Davit Baghdasaryan\n  \n  Co-Founder & CEO @ Krisp\n- Michael Grinich, Founder & CEO @ WorkOS\n## Michael Grinich\n  \n  Founder & CEO @ WorkOS\n- ![Laurie Voss, Head of Developer Relation",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.81405276
+          },
+          {
+            "source_url": "https://vapi.ai/blog/the-frontier-voice-ai-summit-is-back-heres-whos-coming",
+            "title": "The Frontier Voice AI summit is back. Here's who's coming. - Vapi AI Blog",
+            "supporting_text": "# The Frontier Voice AI summit is back. Here's who's coming.\n## The lineup so far\nThat starts with the people building the models and infrastructure: the teams behind how voice agents hear, speak, and connect, from speech recognition and voice synthesis to the real-time audio and telephony layers underneath.\n- Scott Stephenson, Co-Founder & CEO, Deepgram\n- Klemen Simonic, CEO, Soniox\n- Neil Zeghidour, CEO, Gradium\n- Brandon Yang, Co-Founder, Cartesia\n- Kwindla Hultman Kramer, Co-Founder & CEO, Daily\n- Andy O'Dower, VP, Field CTO, Twilio [...] \n- Brooke Hopkins, Founder & CEO, Coval\n- Laurie Voss, Head of Developer Relations, Arize AI\nPlus, you'll hear from customers already running voice agents in production. Real volume, compelling use cases, and what they learned along the way. [...] And of course, you'll hear from the team at Vapi. Jordan opens with the product and company update, including new releases and where the platform goes next. Nikhil shares where he sees voice heading. Vapi engineers will walk through what they've shipped, what they're building now, and how to get the most out of the platform.\n- Jordan Dearsley, Founder & CEO, Vapi\n- Nikhil Gupta, Founder & CTO, Vapi",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.74761593
+          },
+          {
+            "source_url": "https://auth.vapi.ai/storage/v1/object/public/files/1723035894375-c487bc67-972a-4c23-ad4a-5bf5bab0a78c.pdf",
+            "title": "https://auth.vapi.ai/storage/v1/object/public/files/1723035894375-c487bc67-972a-4c23-ad4a-5bf5bab0a78c.pdf",
+            "supporting_text": "By doing so, we not only meet but exceed the expectations of our clients, ensuring a superior customer experience.\nP R O P R I E T A R Y A N D C O N F I D E N T I A L | I N V E S T O R P R E S E N T A T I O N Founders Tariq Alinur - Co-founder & CEO 35+ years of Senior Leadership experience in the BPO and Contact Center Industry. Founder of a publicly traded Business Process Outsourcing company, FirstSource (XNSE: FSL). [...] His expertise in designing contact center solutions for Fortune 500 companies and pioneering AI in customer service has made him a respected and influential industry leader.\nP R O P R I E T A R Y A N D C O N F I D E N T I A L | I N V E S T O R P R E S E N T A T I O N Marty Sarim - Co-founder Leadership Team Stan Brovont – Board Member & Investment Advisor Stan has 30+ years of experience in global corporate strategic planning and execution.",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.6645403
+          },
+          {
+            "source_url": "https://vapi.ai/vapicon-2026/agenda",
+            "title": "Agenda — VapiCon 2026",
+            "supporting_text": "VapiCon 2026\n\nScroll\n\nNovember 11–12 · San Francisco\n\n# AGENDA.\n\n2 Days\n\n1,200+ Attendees\n\n50+ Speakers\n\n20+ Sponsors\n\nBuilder Track\n\nOperator Track\n\n8:30 AM\n\nLight Breakfast\n\nDoors open\n\n9:30 AM\n\nOpening Keynote\n\nOpening Keynote + Vapi Product & Company Update\n\nJordan Dearsley\n\nFounder & CEO · Vapi\n\nVapiVapi\n\nVapi\n\n10:15 AM\n\nMorning Keynote\n\nHow the Next Voice Agents Will Be Built\n\nScott Stephenson\n\nCEO · Deepgram\n\nDeepgramDeepgram\n\nDeepgram\n\n11:00 AM · Breakout 1\n\nBuilder Track\n\nStage 1 [...] \n\nSkipping Turns: A More Responsive Architecture for Voice Agents\n\nJustin Uberti\n\nHead of Realtime AI · OpenAI\n\nOpenAIOpenAI\n\nOpenAI\n\nOperator Track\n\nStage 2\n\nSurprised by the Data: Can Voice AI Outperform Humans?\n\nWhich “human” skills voice AI is quietly matching, improving, or still falling short on.\n\nAnna Oh\n\nHead of Product & Design · Norbert Health\n\nNorbert HealthNorbert Health\n\nNorbert Health\n\nMartin Siniawski\n\nFounder & CEO · Rest\n\nRestRest\n\nRest\n\nJoshua March [...] \n\nCo-Founder & CEO · Veritus\n\nVeritusVeritus\n\nVeritus\n\nCharles Hua\n\nHead of Product & Engineering · Pinnacle\n\nPinnaclePinnacle\n\nPinnacle\n\nRyan Ratner\n\nSr. Product Marketing Manager · Vapi\n\nVapiVapi\n\nVapi\n\n11:30 AM\n\nLunch Break\n\n11:30 AM to 1:00 PM\n\n1:00 PM · Breakout 2\n\nBuilder Track\n\nStage 2\n\nFDE Demo: Emotional Sentiment with High Speed Classifier Models\n\nNoah Raynor\n\nForward Deployed Engineer · Vapi\n\nVapiVapi\n\nVapi\n\nDhruva Reddy\n\nForward Deployed Engineer · Vapi\n\nVapiVapi",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.65808797
+          },
+          {
+            "source_url": "https://vapi.ai/customers/ancile-services",
+            "title": "Vapi Customers | Ancile Services - Vapi",
+            "supporting_text": "# Ancile Services bet its logistics recruiting business on speed, and built it on Vapi\n24/7\n\nCoverage\n\n“\"Ten years from now, what's not going to change? A lot is coming, but speed isn't going to change. If you can get a package delivered faster, you're going to win. We're not implementing AI to reduce cost. We know speed wins, and if we can deliver a candidate to a client faster, they're always willing to pay more for it.\"”\n\nRonak Shah from Ancile Services\n\nRonak Shah, Co-Founder and CEO",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.56067365
+          },
+          {
+            "source_url": "https://vapi.ai/vapicon-2026?coupon=SUPERHUMAN50&shad=1",
+            "title": "VapiCon 2026",
+            "supporting_text": "- Jordan Dearsley, Founder & CEO @ Vapi [...] \n\n## Jordan Dearsley\n  \n  Founder & CEO @ Vapi\n- Nikhil Gupta, Founder & CTO @ Vapi\n## Nikhil Gupta\n  \n  Founder & CTO @ Vapi\n- Harrison Chase, Co-Founder & CEO @ Langchain\n## Harrison Chase\n  \n  Co-Founder & CEO @ Langchain\n- Guillermo Rauch, CEO @Vercel\n## Guillermo Rauch\n  \n  CEO @Vercel\n- Scott Stephenson, Co-Founder & CEO @ Deepgram\n## Scott Stephenson\n  \n  Co-Founder & CEO @ Deepgram\n- ![Tanay Kothari, Founder & CEO @ Wispr Flow](",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.8221891
+          },
+          {
+            "source_url": "https://vapi.ai/vapicon-2026",
+            "title": "VapiCon 2026",
+            "supporting_text": "## Jordan Dearsley\n  \n  Founder & CEO @ Vapi\n- Nikhil Gupta, Founder & CTO @ Vapi\n## Nikhil Gupta\n  \n  Founder & CTO @ Vapi\n- Harrison Chase, Co-Founder & CEO @ Langchain\n## Harrison Chase\n  \n  Co-Founder & CEO @ Langchain\n- Guillermo Rauch, CEO @Vercel\n## Guillermo Rauch\n  \n  CEO @Vercel\n- Scott Stephenson, Co-Founder & CEO @ Deepgram\n## Scott Stephenson\n  \n  Co-Founder & CEO @ Deepgram\n- Tanay Kothari, Founder & CEO @ Wispr Flow\n## Tanay Kothari\n  \n  Founder & CEO @ Wispr Flow [...] \n## Brooke Hopkins\n  \n  Founder & CEO @ Coval\n- Davit Baghdasaryan, Co-Founder & CEO @ Krisp\n## Davit Baghdasaryan\n  \n  Co-Founder & CEO @ Krisp\n- Michael Grinich, Founder & CEO @ WorkOS\n## Michael Grinich\n  \n  Founder & CEO @ WorkOS\n- ![Laurie Voss, Head of Developer Relation",
+            "source_type": "company_website",
+            "result_type": "leadership",
+            "score": 0.81844676
+          },
+          {
+            "source_url": "https://rocketreach.co/jordan-dearsley-email_30410475",
+            "title": "Jordan Dearsley Email & Phone Number | Vapi Founder, CEO Contact Information",
+            "supporting_text": "Login Sign Up Products Solutions Customers Pricing Login Sign Up Jordan Dearsley Email & Phone Number Founder, CEO @ Vapi (YC W21) Emails (2) @gmail.com @vapi.ai Phone Numbers (2) +1 416-602-XXXX +1 415-798-XXXX View Jordan's Email & Phone Number Jordan Dearsley Location San Francisco, CA, US Jordan Dearsley Work Founder, CEO @ Vapi (YC W21) (August 2023 - Present) Founder, CEO @ Superpowered (YC W21) (December 2020 - December 2023) Software Engineer Intern @ Wealthsimple (September 2019 - [...] Search Others Named Jordan Dearsley Jordan Dearsley Founder, CEO San Francisco, CA, US View 2 gmail.com vapi.ai 2 +1 416-602-XXXX +1 415-798-XXXX View Similar Profiles Top Vapi (YC W21) Employees Nathalie Criou Vice President of Product Management San Francisco, CA, US View 4 gmail.com yahoo.fr sybill.ai , ... 5+ +1 415-826-XXXX +1 415-825-XXXX +1 415-341-XXXX ... Vijay Raghunathan Vice President of Software Engineering San Francisco, CA, US View 5 gmail.com yahoo.com hotmail.com , ... [...] Nikhil Gupta Founder, CTO San Francisco, CA, US View 1 vapi.ai 1 +1 925-353-XXXX Aash Bansal Director of Demand Generation San Francisco, CA, US View 3 hotmail.com gmail.com vapi.ai 1 +1 972-375-XXXX Bharatharajan Pudugramam Head of Global Solutions Engineering Redwood City, CA, US View 1 gmail.com 1 +1 919-946-XXXX Sharrifah Lorenz Partnerships California, United States View 2 gmail.com cognition.ai 5+ +1 415-660-XXXX +1 415-777-XXXX +1 415-370-XXXX ...",
+            "source_type": "external_search",
+            "result_type": "leadership",
+            "score": 0.7967673
+          },
+          {
+            "source_url": "https://www.rayaadvisory.com/top-50-ai-founders-2026/vapi-ai",
+            "title": "Vapi AI - Top 50 AI Founders of 2026 by Raya Advisory",
+            "supporting_text": "# Vapi AI\nJordan DearsleyCo-Founder & CEO\n\nNikhil GuptaCo-Founder & CTO\n\nVapi AI is an AI-native voice infrastructure platform enabling developers and enterprises to build, deploy, and scale conversational AI agents that automate customer service, sales, scheduling, and other phone-based workflows. Its developer-first platform combines speech recognition, large language models, voice synthesis, and real-time orchestration to power natural, human-like conversations at enterprise scale.",
+            "source_type": "external_search",
+            "result_type": "leadership",
+            "score": 0.7966091
+          }
+        ],
+        "linkedin_sources": [],
+        "errors": [],
+        "api_request_attempts": 3
+      }
+    }
+  ],
+  "usage_summary": {
+    "api_request_count": 6,
+    "logical_api_call_count": 6,
+    "input_tokens": 8631,
+    "output_tokens": 1742,
+    "total_tokens": 10373,
+    "requests_with_usage": 6,
+    "requests_without_usage": 0,
+    "requests_with_complete_usage": 6,
+    "usage_complete": true,
+    "estimated_api_cost_usd": null,
+    "available_cost_estimates_usd": 0,
+    "requests_with_cost_estimate": 0,
+    "requests_without_cost_estimate": 6,
+    "cost_estimates_complete": false,
+    "per_company": {
+      "postman.com": {
+        "api_request_count": 2,
+        "logical_api_call_count": 2,
+        "input_tokens": 4038,
+        "output_tokens": 696,
+        "total_tokens": 4734,
+        "requests_with_usage": 2,
+        "requests_without_usage": 0,
+        "requests_with_complete_usage": 2,
+        "usage_complete": true,
+        "estimated_api_cost_usd": null,
+        "available_cost_estimates_usd": 0,
+        "requests_with_cost_estimate": 0,
+        "requests_without_cost_estimate": 2,
+        "cost_estimates_complete": false
+      },
+      "supabase.com": {
+        "api_request_count": 2,
+        "logical_api_call_count": 2,
+        "input_tokens": 2196,
+        "output_tokens": 470,
+        "total_tokens": 2666,
+        "requests_with_usage": 2,
+        "requests_without_usage": 0,
+        "requests_with_complete_usage": 2,
+        "usage_complete": true,
+        "estimated_api_cost_usd": null,
+        "available_cost_estimates_usd": 0,
+        "requests_with_cost_estimate": 0,
+        "requests_without_cost_estimate": 2,
+        "cost_estimates_complete": false
+      },
+      "vapi.ai": {
+        "api_request_count": 2,
+        "logical_api_call_count": 2,
+        "input_tokens": 2397,
+        "output_tokens": 576,
+        "total_tokens": 2973,
+        "requests_with_usage": 2,
+        "requests_without_usage": 0,
+        "requests_with_complete_usage": 2,
+        "usage_complete": true,
+        "estimated_api_cost_usd": null,
+        "available_cost_estimates_usd": 0,
+        "requests_with_cost_estimate": 0,
+        "requests_without_cost_estimate": 2,
+        "cost_estimates_complete": false
+      }
+    },
+    "unassigned": {
+      "api_request_count": 0,
+      "logical_api_call_count": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "requests_with_usage": 0,
+      "requests_without_usage": 0,
+      "requests_with_complete_usage": 0,
+      "usage_complete": true,
+      "estimated_api_cost_usd": 0,
+      "available_cost_estimates_usd": 0,
+      "requests_with_cost_estimate": 0,
+      "requests_without_cost_estimate": 0,
+      "cost_estimates_complete": true
+    }
+  }
+}
